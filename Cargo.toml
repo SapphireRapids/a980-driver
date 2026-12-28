@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/a980-core",
+    "crates/a980-probe",
+    "crates/a980-app",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.89"
+
+[workspace.dependencies]
+hidapi = { version = "2.6.7", features = ["windows-native"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+cpui = { version = "=0.4.3", features = ["i18n"] }
+cpui-desktop = "=0.4.3"
+cpui-notify = "=0.4.3"
+image = { version = "0.25", default-features = false, features = ["png", "gif", "jpeg"] }
+winreg = "0.55"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.dev.package."*"]
+opt-level = 2

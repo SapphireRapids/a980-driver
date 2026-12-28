@@ -1,0 +1,113 @@
+{
+  "failed": 0,
+  "items": [
+    {
+      "name": "屏幕语言",
+      "status": "ok",
+      "value": "0"
+    },
+    {
+      "name": "DPI 档位",
+      "status": "ok",
+      "value": "Dpi { count: 5, stage: 4, x: [400, 800, 1600, 3200, 6400], y: [400, 800, 1600, 3200, 6400] }"
+    },
+    {
+      "name": "回报率",
+      "status": "ok",
+      "value": "Polling { usb: 1, rate: 8 }"
+    },
+    {
+      "name": "当前配置",
+      "status": "ok",
+      "value": "1"
+    },
+    {
+      "name": "灯区 1 灯效",
+      "status": "ok",
+      "value": "LedEffect { effect: 5, flag: 0, speed: 1, colors: [] }"
+    },
+    {
+      "name": "灯区 1 亮度",
+      "status": "ok",
+      "value": "255"
+    },
+    {
+      "name": "按键 1",
+      "status": "ok",
+      "value": "Button { id: 1, code: 1, data: [1, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 2",
+      "status": "ok",
+      "value": "Button { id: 2, code: 1, data: [2, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 3",
+      "status": "ok",
+      "value": "Button { id: 3, code: 1, data: [3, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 4",
+      "status": "ok",
+      "value": "Button { id: 4, code: 1, data: [4, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 5",
+      "status": "ok",
+      "value": "Button { id: 5, code: 1, data: [5, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 10",
+      "status": "ok",
+      "value": "Button { id: 10, code: 4, data: [1, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 11",
+      "status": "ok",
+      "value": "Button { id: 11, code: 4, data: [255, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 9",
+      "status": "ok",
+      "value": "Button { id: 9, code: 16, data: [0, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 8",
+      "status": "ok",
+      "value": "Button { id: 8, code: 17, data: [0, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 14",
+      "status": "ok",
+      "value": "Button { id: 14, code: 22, data: [1, 144, 1, 144, 0] }"
+    },
+    {
+      "name": "按键 15",
+      "status": "ok",
+      "value": "Button { id: 15, code: 30, data: [0, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 16",
+      "status": "ok",
+      "value": "Button { id: 16, code: 1, data: [5, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 17",
+      "status": "ok",
+      "value": "Button { id: 17, code: 1, data: [4, 0, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 18",
+      "status": "ok",
+      "value": "Button { id: 18, code: 6, data: [8, 8, 0, 0, 0] }"
+    },
+    {
+      "name": "按键 19",
+      "status": "ok",
+      "value": "Button { id: 19, code: 6, data: [8, 7, 0, 0, 0] }"
+    }
+  ],
+  "passed": true,
+  "skipped": 0,
+  "total": 21
+}

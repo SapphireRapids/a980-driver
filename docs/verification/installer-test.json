@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "checks": {
+    "currentuser_install": true,
+    "currentuser_exe_runs": true,
+    "currentuser_uninstall": true,
+    "allusers_install": true,
+    "allusers_uninstall": true
+  },
+  "details": {
+    "currentuser_exit": 0,
+    "currentuser_dir": "C:\\Users\\lioncove404\\AppData\\Local\\Programs\\A980 Driver Center",
+    "currentuser_exe_ok": true,
+    "currentuser_uninstaller_ok": true,
+    "currentuser_hkcu_entry": true,
+    "currentuser_hklm_entry": false,
+    "currentuser_startmenu_ok": true,
+    "currentuser_exe_runs": true,
+    "currentuser_uninstall_exit": 0,
+    "currentuser_dir_removed": true,
+    "currentuser_hkcu_entry_removed": true,
+    "currentuser_startmenu_removed": true,
+    "currentuser_appdata_removed": true,
+    "currentuser_autostart_removed": true,
+    "allusers_exit": 0,
+    "allusers_dir": "C:\\Program Files\\A980 Driver Center",
+    "allusers_exe_ok": true,
+    "allusers_hklm_entry": true,
+    "allusers_hkcu_entry": false,
+    "allusers_startmenu_ok": true,
+    "allusers_uninstall_exit": 0,
+    "allusers_dir_removed": true,
+    "allusers_hklm_entry_removed": true,
+    "allusers_appdata_removed": true,
+    "allusers_autostart_removed": true
+  }
+}

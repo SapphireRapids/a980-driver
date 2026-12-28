@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": {
+    "ask_keeps_alive": true,
+    "tray_hides_window": true,
+    "quit_exits": true
+  },
+  "modes": {
+    "ask": {
+      "window_seen": true,
+      "alive_after_close": true,
+      "main_window_visible_after_close": true,
+      "window_hidden_after_close": false
+    },
+    "tray": {
+      "window_seen": true,
+      "alive_after_close": true,
+      "main_window_visible_after_close": false,
+      "window_hidden_after_close": true
+    },
+    "quit": {
+      "window_seen": true,
+      "alive_after_close": false
+    }
+  }
+}

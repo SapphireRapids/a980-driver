@@ -1,0 +1,20 @@
+[package]
+name = "a980-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "DAREU A980 Control Center — CPUI-based single-file driver console"
+
+[[bin]]
+name = "a980-driver"
+path = "src/main.rs"
+
+[dependencies]
+a980-core = { path = "../a980-core" }
+cpui = { workspace = true }
+cpui-desktop = { workspace = true }
+cpui-notify = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+image = { workspace = true }
+winreg = { workspace = true }

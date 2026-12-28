@@ -1,0 +1,14 @@
+[package]
+name = "a980-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "DAREU A980 HID protocol core (TG feature-report protocol, verified commands + experimental extensions)"
+
+[dependencies]
+hidapi = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+
